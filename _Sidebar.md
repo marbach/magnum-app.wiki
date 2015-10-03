@@ -5,6 +5,7 @@
   * [[Credits]]
   * [[Contact]]
 
-* [[Help]]
+* [[User guide]]
   * [[Installation]]
-  * [[FAQ]]
+
+* [[FAQ]]
