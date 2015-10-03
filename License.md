@@ -1,10 +1,8 @@
-**Synopsis**
+### Synopsis
 
 Magnum is distributed under the MIT License, which is a permissive license that is short and to the point. It lets you do anything with our code with proper attribution / [[citation of our paper | How to cite]] and without warranty.
 
-***
-
-**[MIT License](http://opensource.org/licenses/MIT)**
+### MIT License
 
 Copyright (c) 2015 Daniel Marbach
 
