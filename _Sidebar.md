@@ -1,3 +1,5 @@
 * [[Home]]
+  * [[Help]]
   * [[FAQ]]
+  * [[License]]
   * [[Contact]]
