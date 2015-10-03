@@ -1,4 +1,4 @@
-* [[About]]
+* [[Home]]
   * [[Reference]]
   * [[License]]
   * [[Credits]]
