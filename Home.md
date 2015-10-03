@@ -16,15 +16,15 @@ Magnum is under active development, more features are currently being added.
 ***
 
 **On this wiki**
-* [[Home]]
-  * [[Download]]
+* [[About]]
   * [[Reference]]
   * [[License]]
   * [[Credits]]
   * [[Contact]]
-* [[User guide]]
-* [[FAQ]]
-
+* [[Download]]
+* [[Help]]
+  * [[Installation]]
+  * [[FAQ]]
 
 ***
 ![UNIL logo](https://github.com/marbach/gpdream/blob/master/wiki/images/unil_logo.png)
