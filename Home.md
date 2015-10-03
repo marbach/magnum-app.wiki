@@ -16,7 +16,7 @@ Magnum is under active development, more features are currently being added.
 ***
 
 **On this wiki**
-* [[About]]
+* [[Home]]
   * [[Reference]]
   * [[License]]
   * [[Credits]]
@@ -24,6 +24,7 @@ Magnum is under active development, more features are currently being added.
 * [[Download]]
 * [[Help]]
   * [[Installation]]
+  * [[Performing analyses]]
   * [[FAQ]]
 
 ***
