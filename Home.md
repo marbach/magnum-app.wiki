@@ -22,9 +22,9 @@ Magnum is under active development, more features are currently being added.
   * [[License]]
   * [[Credits]]
   * [[Contact]]
-* [[Help]]
-  * [[Installation]]
-  * [[FAQ]]
+* [[User guide]]
+* [[FAQ]]
+
 
 ***
 ![UNIL logo](https://github.com/marbach/gpdream/blob/master/wiki/images/unil_logo.png)
