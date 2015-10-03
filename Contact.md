@@ -1,6 +1,6 @@
 **Report an issue**
 
-[GitHub issues tracker]()
+* [GitHub issues tracker]()
 
 **Email**
 
