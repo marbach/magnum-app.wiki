@@ -6,4 +6,5 @@
 * [[Download]]
 * [[Help]]
   * [[Installation]]
+  * [[Performing analyses]]
   * [[FAQ]]
