@@ -2,4 +2,5 @@
   * [[Help]]
   * [[FAQ]]
   * [[License]]
+  * [[Credits]]
   * [[Contact]]
