@@ -1,11 +1,11 @@
-* [[Home]]
-  * [[Download]]
+* [[About]]
   * [[Reference]]
   * [[License]]
   * [[Credits]]
   * [[Contact]]
 
-* [[User guide]]
-  * [[Installation]]
+* [[Download]]
 
-* [[FAQ]]
+* [[Help]]
+  * [[Installation]]
+  * [[FAQ]]
