@@ -17,6 +17,8 @@
 
 Magnum is under active development, more features are currently being added.
 
+***
+
 **On this wiki**
 * [[Home]]
   * [[Download]]
