@@ -1,6 +1,6 @@
 **Report an issue**
 
-* [GitHub issues tracker]()
+* [GitHub issues tracker](https://github.com/marbach/magnum-app/issues)
 
 **Email**
 
