@@ -1,7 +1,3 @@
-**Report an issue**
+**See our contact information at:**
 
-* [GitHub issues tracker](https://github.com/marbach/magnum-app/issues)
-
-**Email**
-
-* Daniel Marbach: daniel.marb...@gmail.com (fill in the missing letters of my name)
+* [regulatorycircuits.org/contact.html](http://regulatorycircuits.org/contact.html)
