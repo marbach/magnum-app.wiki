@@ -1,6 +1,6 @@
 ### Binaries
 
-* [regulatorycircuits.org/download](http://regulatorycircuits.org/download)
+* [regulatorycircuits.org/download.html](http://regulatorycircuits.org/download.html)
 
 ### Source code
 
