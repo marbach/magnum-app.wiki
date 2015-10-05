@@ -1,4 +1,4 @@
-### See our publications at: 
+**See our publications at:**
 
-### [regulatorycircuits.org/papers.html](http://regulatorycircuits.org/papers.html)
+* **[regulatorycircuits.org/papers.html](http://regulatorycircuits.org/papers.html)**
 
