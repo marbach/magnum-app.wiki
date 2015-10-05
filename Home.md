@@ -4,7 +4,7 @@
 * [regulatorycircuits.org](http://regulatorycircuits.org)
 
 **Reference**
-* Marbach D, Lamparter D, Quon G, Kellis M, Kutalik Z, and Bergmann S. Tissue-specific regulatory circuits reveal variable modular perturbations across complex diseases. Submitted (preprint available upon request).
+* Marbach D, Lamparter D, Quon G, Kellis M, Kutalik Z, and Bergmann S. **Tissue-specific regulatory circuits reveal variable modular perturbations across complex diseases**. Submitted (preprint available upon request).
 
 **Features**
 * Network connectivity enrichment analysis
