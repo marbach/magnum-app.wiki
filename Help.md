@@ -2,7 +2,7 @@
 
 **1. The paper**
 
-The methods and options implemented in the app are all described in detail in [[our paper | Reference]]. In the user guide, we assume that you have read the paper including the Methods section :)
+The methods and options implemented in the app are all described in detail in [our paper](http://regulatorycircuits.org/papers.html). In the user guide, we assume that you have read the paper including the Methods section :)
 
 **2. User guide & FAQ**
 
@@ -20,4 +20,4 @@ The user guide of the **command-line tool** is available as a pdf:
 
 **4. Contact us**
 
-* [[Contact]]
+* [Contact](http://regulatorycircuits.org/contact.html)
