@@ -1,6 +1,6 @@
 ### Synopsis
 
-Magnum is distributed under the MIT License, which is a permissive license that is short and to the point. It lets you do anything with our code with proper attribution / [[citation of our paper | Reference]] and without warranty.
+Magnum is distributed under the [MIT License](https://opensource.org/licenses/MIT), which is a permissive license that is short and to the point. It lets you do anything with our code with proper attribution / [[citation of our paper | Reference]] and without warranty.
 
 ### MIT License
 
