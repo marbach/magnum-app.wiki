@@ -24,4 +24,4 @@ Installation is standard for each platform.
 
 1. Double-click the dmg file (magnum-macos64.dmg)
 2. Drag-and-drop the Magnum.app to your Applications folder
-![Mac OSX installer screenshot](https://github.com/marbach/gpdream/blob/master/wiki/screenshots/installer_macosx.jpeg)
+![Mac OSX installer screenshot](https://github.com/marbach/magnum-app/blob/master/wiki/screenshots/installer_macosx.jpeg)
