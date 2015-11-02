@@ -16,4 +16,12 @@ Magnum is distributed as a self-contained package, there are no requirements for
 Download the package for your system at:
 * http://regulatorycircuits.org/download.html
 
+### 3. Installation
 
+Installation is standard for each platform.
+
+**Mac OSX**
+
+1. Double-click the dmg file (magnum-macos64.dmg)
+2. Drag-and-drop the Magnum.app to your Applications folder
+  
